@@ -7,7 +7,7 @@
 # - credits : qui signe le cours, et avec quels comptes GitHub. Reprise
 #   par le support de cours, elle reste dans ce dépôt.
 course:
-  name: "Linux — utilisation"
+  name: "Linux : utilisation"
   RNCP:     ## TSSR (Technicien Supérieur Systèmes et Réseaux) et AIS (Administrateur d'Infrastructures Sécurisées)
     - RNCP42463
     - RNCP37680
